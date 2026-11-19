@@ -1,0 +1,5 @@
+weight,algo,prep_s,peak_mb,extra
+length,alt,0.014925750001566485,,8 landmarks
+length,ch,1.176107040984789,,9949 shortcuts (+176% edges)
+travel_time,alt,0.016329583013430238,,8 landmarks
+travel_time,ch,0.6042846659838688,,7068 shortcuts (+125% edges)
